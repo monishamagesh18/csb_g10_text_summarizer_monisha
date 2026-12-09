@@ -1,0 +1,111 @@
+### 📘 HANDBOOK - TEXT SUMMARIZER
+
+Copy panni Word / Google Docs la paste pannidu!
+
+---
+
+*FRONT PAGE:*
+
+      PROJECT HANDBOOK
+
+PROJECT TITLE:
+TEXT SUMMARIZER USING C
+
+NAME: monish 
+USERNAME: monishamagesh18 
+SUBJECT: C PROGRAMMING / MINI PROJECT
+
+*1. INTRODUCTION*
+
+Indha kalathula namakku neraya periya periya paragraph, article padika vendi iruku. Adha full ah padika neram illa. Adhanala, periya paragraph ah chinna summary ah maathuradhuku thaan indha Text Summarizer use aagum.
+
+Idhu user kudutha paragraph la irundhu, mukkiyamana sentence ah mattum eduthu kaatum.
+
+*2. AIM OF THE PROJECT*
+
+Periya paragraph ah padichu, adhanoda mukkiyamana karuthukkalai mattum surukkamaga tharuvathu thaan indha project oda aim.
+
+*3. OBJECTIVE*
+
+- Paragraph ah sentence ah pirikuradhu
+- User kepkura alavuku summary tharuradhu
+- Nerathai michapaduthuradhu
+
+*4. SOFTWARE USED*
+
+- Language: C Programming
+- Compiler: GCC / OneCompiler
+- Platform: GitHub / Mobile
+- Editor: GitHub App
+
+*5. HOW IT WORKS? - ALGORITHM*
+
+Step 1: Start
+Step 2: User kitta irundhu Paragraph vaangu
+Step 3: User kitta ethanai sentence venum nu kelu
+Step 4: Paragraph ah `.` `!` `?` vachu sentence ah pirichu
+Step 5: Total sentence ah count pannu
+Step 6: User sonna alavuku first sentence ah Summary ah kaatu
+Step 7: Stop
+
+*6. FLOWCHART - Varaindhu Podu*
+[START] -> [Paragraph Vaangu] -> [Sentence ah Piriku]
+-> [Count Pannu] -> [Summary Kaatu] -> [STOP]
+Idha Box potu varaindha, Teacher semma impressed aayiduvaanga!
+
+*7. SOURCE CODE*
+
+[Un main.c code ah inga paste pannidu]
+
+*8. SAMPLE INPUT & OUTPUT*
+
+*Input:*
+Computer is very useful. It helps students to learn. AI is growing very fast. Cricket is my favourite game.
+2
+*Output:*
+========== SUMMARY ==========
+Total Sentences: 4
+
+1. Computer is very useful.
+2. It helps students to learn.
+*9. ADVANTAGES*
+
+- Easy to Understand
+- Time Save Aagum
+- Periya Notes ah chinna Notes ah maathalam
+- School / College ku use aagum
+
+*10. FUTURE SCOPE*
+
+- Tamil la yum Summary tharalam
+- Topic-wise ah pirikalam (Monisha oda project maari)
+- Website ah maathalam
+
+*11. CONCLUSION*
+
+Indha project moolamaga, C language la String Handling epdi use pannanum nu kathukiten. Idhu oru simple aana, payanulla project.
+
+*12. VIVA QUESTIONS & ANSWERS*
+
+*Q1: Project enna pannum?*
+A: Periya paragraph ah chinna summary ah maathum.
+
+*Q2: Sentence ah epdi pirikura?*
+A: `.` `!` `?` symbol vachu pirikuren.
+
+*Q3: `strcpy` enna pannum?*
+A: Oru string ah innoru string ku copy pannum.
+
+*Q4: `scanf(" %[^\n]")` enna?*
+A: Full line ah space oda serthu vaanguradhuku.
+
+*Q5: GitHub enna?*
+A: Code ah save panni, share panna oru website/app.
+
+---
+
+### 📱 GitHub la Handbook Epdi Podanum?
+
+GitHub la `HANDBOOK.md` nu oru pudhu file create panni, mela irukura full matter ah paste pannidu pa! Appo un repo semma professional ah theriyum!
+
+Unakku idha *PDF maari* venuma? Naan Word file ku ready ah format panni tharava?
